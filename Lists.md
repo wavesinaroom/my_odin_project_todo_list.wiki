@@ -14,5 +14,6 @@ Lists title can be edited by clicking on them and inputting the new title.
 ### List Deletion
 Lists  can be deleted by clicking on the respective option.
 
-
+### List Dragging
+Lists dragging aids organization but the don't have a assignment effect which means that any list can be dragged anywhere to change the other but that doesn't have any extra influence on cards or projects.
 
