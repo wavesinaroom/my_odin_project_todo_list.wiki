@@ -4,7 +4,7 @@ Call it a day is a to-do list app that lets users create cards to be sorted in p
 
 Currently, Call it a day will include the following feature not excluded to be expanded.
 
-1. Cards
+1. [https://github.com/wavesinaroom/my_odin_project_todo-list/wiki/Account](cards.md)
 2. Lists
 3. Projects
 4. Accounts
