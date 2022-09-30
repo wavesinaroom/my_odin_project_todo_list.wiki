@@ -6,7 +6,7 @@ Currently, Call it a day will include the following feature not excluded to be e
 
 1. [Cards](https://github.com/wavesinaroom/my_odin_project_todo-list/wiki/Cards)
 2. [Lists](https://github.com/wavesinaroom/my_odin_project_todo-list/wiki/Lists)
-3. [Projects](https://github.com/wavesinaroom/my_odin_project_todo-list/wiki/Projects)
+3. [Project](https://github.com/wavesinaroom/my_odin_project_todo-list/wiki/Project)
 4. [Accounts](https://github.com/wavesinaroom/my_odin_project_todo-list/wiki/Account)
 
 
