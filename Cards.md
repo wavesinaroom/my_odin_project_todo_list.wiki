@@ -15,6 +15,20 @@ Ideally priorities are some sort of enumeration implementation that shields itse
 Notes are similar to the app description field. However, they are smaller to keep cards size good enough to fit many of them in the screen comfortably.
 ###Checklist
 A checklist is basically an expandable array of boolean values linked to strings. Booleans check the states and strings with them a proper name.
+### Card List
+Cards always belong to lists. They don't need to have a variable that users can change directly since dragging cards from and to different lists will do that change.
 
 ## Actions
-f 
+
+Actions are functions within card objects that will be represented by a GUI inside each card to start with. Although, a more general panel for modifying cards is also possible 
+
+### Card Creation
+A user can create a card by completing one field at least before clicking the creation button. No fields completed and wrong input throw exceptions
+### Card Duplication
+Cards can be duplicated by clicking on a duplication button. 
+### Card Editing
+Card fields are always open for editing. They should enable users click on them to edit and click on a button to save changes if clicking away from the field save changes is not possible to implement
+### Card Deletion
+Card be deleted by hitting the delete button
+### Card Dragging
+Cards always belong to a list even to the default to-do list when there's no users assignment. That said, users must be able to place cards from an to any available list.
