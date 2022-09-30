@@ -1,5 +1,3 @@
-# Cards
-
 Cards are the smallest unit of the application, thus the most likely feature to be developed first. They included the following features and actions. Features should be stored in variables whereas actions should be called as methods. 
 
 ## Features
