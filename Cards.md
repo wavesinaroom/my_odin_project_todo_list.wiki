@@ -12,7 +12,7 @@ Ideally priorities are some sort of enumeration implementation that shields itse
 ### Notes
 Notes are similar to the app description field. However, they are smaller to keep cards size good enough to fit many of them in the screen comfortably.
 ### Checklists
-A checklist is basically an expandable array of boolean values linked to strings. Booleans check the states and strings with them a proper name.
+A checklist is basically an expandable array of boolean values linked to strings. Booleans check the states and strings give them a proper name.
 ### Card Lists
 Cards always belong to lists. They don't need to have a variable that users can change directly since dragging cards from and to different lists will do that change.
 
